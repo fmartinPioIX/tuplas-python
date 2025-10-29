@@ -1,0 +1,60 @@
+print("Punto 1:")
+print("")
+peliculas=("El Padrino", "Francisco Ford Coppola", 1972, "Drama")
+titulo=peliculas[0]
+autor=peliculas[1]
+print(f"El titulo es: {titulo} y el autor es: {autor}")
+anio_genero=peliculas[-2:]
+print("")
+print("Punto 2:")
+print("")
+# peliculas.insert(3, 1974)
+# Las tuplas son listas no modificables, por lo cual, este comando no es efectuable
+print("")
+print("Punto 3:")
+print("")
+pelicula_completa=peliculas+("175 minutos",)
+print(pelicula_completa)
+print("")
+print("Punto 4:")
+print("")
+pelicula_doble = peliculas * 2
+print("")
+print("Punto 5:")
+print("")
+es_drama="Drama" in peliculas
+print(es_drama)
+print("")
+print("Punto 6:")
+print("")
+titulo, director, año, genero = peliculas
+print("")
+print("Punto 7:")
+print("")
+pelicula1=("Sueños de fuga", 1994)
+pelicula2=("La Gran Aventura Lego", 2014)
+pelicula3=("Una Película de Minecraft", 2025)
+cine=pelicula1+pelicula2+pelicula3
+print(cine[2:4])
+print("")
+print("Punto 8:")
+print("")
+pelicula_lista = list(peliculas)
+print("")
+print("Punto 9:")
+print("")
+pelicula_lista.append("Marlon Brando")
+print("")
+print("Punto 10:")
+print("")
+pelicula_tupla=tuple(pelicula_lista)
+print(pelicula_tupla)
+print("")
+print("Punto 11:")
+print("")
+numeros = (10, 20, 30, 40, 50)
+numeros[0]
+numeros[-1]
+indice_cuarenta= numeros.index(40)
+print(indice_cuarenta)
+nuevos_numeros = numeros[1:3] 
